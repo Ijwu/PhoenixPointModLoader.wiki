@@ -184,7 +184,7 @@
 |site_reveal|Reveal site on map|GeoSite|RevealSite|
 |site_stats|Print vairous stats about a site|GeoSite|PrintStats|
 |slots| - shows all body part slots of the character under cursor|TacConsoleGameplay|ListSlots|
-|spawn|(spawn_id, faction: (pp, aln, ... | 1, 2, ...)) spawn an actor under the cursor. If faction is skipped the faction whose turn is at the moment is used|TacticalDeployZone|CmdSpawnActor|
+|spawn|(spawn_id, faction: (pp, aln, ... \| 1, 2, ...)) spawn an actor under the cursor. If faction is skipped the faction whose turn is at the moment is used|TacticalDeployZone|CmdSpawnActor|
 |spawn_aircraft|Creates new aircraft in Geoscape|GeoLevelController|SpawnNewAircraft|
 |spawn_recruit|Spawn recruit to haven. Optional parameter is class type( PX_Assault, NJ_Armadillo, etc.)|GeoHaven|SpawnHavenRecruit|
 |spawn_voxel|[type] [vPos] [hRadius] [height] - spawns a blob at the cursor position|TacticalVoxelMatrix|SpawnBlobCmd|
