@@ -221,4 +221,25 @@
 |version|Shows the current build version|RuntimeBuildInfo|VersionCommand|
 |visit_all_px_bases|Visit all phoenix bases|GeoPhoenixFaction|VisitAllPhoenixBasesCheat|
 |win|End the tactical game winning the battle for the player faction|TacticalLevelController|WinGame|
-|
+
+# Page Details
+Page was auto generated using the following LINQPad script. Markdown formatting done with VSCode and Excel. (LINQPad exports to Excel nicely.)
+
+```csharp
+string path = @"..\Assembly-CSharp.dll";
+
+var asm = Assembly.LoadFrom(path);
+
+asm
+    .GetTypes()
+    .SelectMany(x => x.GetMethods())
+    .Where(x => x.GetCustomAttribute<ConsoleCommandAttribute>() != null)
+    .Select(x =>
+    {
+        var attr = x?.GetCustomAttribute<ConsoleCommandAttribute>();
+        if (attr == null) return null;
+        return new { CommandName = attr.Command, attr.Description, ParentClass = x?.ReflectedType?.Name, MethodName=x?.Name};
+    })
+    .OrderBy(x => x.CommandName)
+    .Dump();
+```
