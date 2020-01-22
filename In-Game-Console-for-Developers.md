@@ -4,7 +4,7 @@ This page attempts to explain the console in more technical terms such that a de
 ## Exposing Console Commands
 Console commands are merely methods which are dynamically called within the Phoenix Point game code. They are annotated with the `Base.Utils.GameConsole.ConsoleCommandAttribute` type. At startup the game will attempt to find all methods with this attribute within its own assembly. The game then collates and stores them for use later by the console.
 
-One of the default mods used by PPML loads with `Low` priority and reads all assemblies loaded in the AppDomain and re-initializes the console command dictionary. (It does not touch already registered commands.)
+One of the default mods used by PPML loads with `Low` priority and reads all assemblies loaded in the `AppDomain` and re-initializes the console command dictionary. (It does not touch already registered commands.)
 
 If the method requires arguments then those may be supplied to the command within the console. The game attempts to automatically convert the given input into the types of your method parameters. All command definitions have the opportunity to define a `Name` and `Description` for their command (within the `ConsoleCommandAttribute`). The `Name` may be used to call the command, if `null` then the method name is used. The `Description` is used to provide a definition of the command behavior for use by other commands (e.g. `help` command).
 
