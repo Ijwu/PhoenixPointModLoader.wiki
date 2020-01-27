@@ -14,7 +14,7 @@ There are a few conditions for a method to be picked up by the in game console. 
 * Define an initial parameter implementing the interface `Base.Utils.GameConsole.IConsole`.
   * Every time the console calls your method it will supply this argument. Use it to output messages to the player or receive more input.
   * Just using a parameter of `IConsole` is a good default.
-* Define all other parameters as types which are defined in the console type conversion dictionary. (See [Console Type Converters](TO-DO))
+* Define all other parameters as types which are defined in the console type conversion dictionary. (See [Console Type Converters](./Console-Type-Converters))
 
 If any of the above conditions is unfulfilled then the method may simply not be recognized by the console.* See the [self decompiled] implementation of `Base.Utils.GameConsole.ConsoleCommandAttribute` for details.
 
