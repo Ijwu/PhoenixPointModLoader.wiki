@@ -17,3 +17,7 @@ IMAGE HERE
 
 ## Step Three
 Run the game! Once you run the game at least once, it will create a `Mods` folder in the root of the game's directories. You may freely insert mod DLLs in this folder to see them loaded. If your mods aren't loading then check out the [troubleshooting page](TO-DO) for help.
+
+You may also create the `Mods` folder yourself, but you must ensure it is in the correct directory.
+
+IMAGE HERE
