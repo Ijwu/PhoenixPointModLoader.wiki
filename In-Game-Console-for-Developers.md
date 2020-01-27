@@ -14,7 +14,7 @@ There are a few conditions for a method to be picked up by the in game console. 
 * Define an initial parameter implementing the interface `Base.Utils.GameConsole.IConsole`.
   * Every time the console calls your method it will supply this argument. Use it to output messages to the player or receive more input.
   * Just using a parameter of `IConsole` is a good default.
-* Define all other parameters as types which are defined in the console type conversion dictionary. (See [Console Type Converters](./Console-Type-Converters))
+* Define all other parameters as types which are defined in the console type conversion dictionary. (See [Console Type Converters](#console-type-converters))
 
 If any of the above conditions is unfulfilled then the method may simply not be recognized by the console.* See the [self decompiled] implementation of `Base.Utils.GameConsole.ConsoleCommandAttribute` for details.
 
@@ -40,3 +40,29 @@ The command may then be executed on the console using `hello`. Here is an exampl
 > hello Ijwu
 Hello, Ijwu!
 ```
+## Console Type Converters
+
+All primitive types are converted automatically from `string` using the .NET built-in conversion methods. No extra types are inherently converted.
+
+Numeric types supported:
+* `int`
+* `uint`
+* `long`
+* `ulong`
+* `short`
+* `ushort`
+* `float`
+* `double`
+* `byte`
+* `sbyte`
+
+String types are inherently supported.
+
+`bool` is supported but supports some extra logic. See the table below:
+
+|Input|Converted Value|
+|---|---|
+|any number >0|`true`|
+|true|`true`|
+|0|`false`|
+|false|`false`|
