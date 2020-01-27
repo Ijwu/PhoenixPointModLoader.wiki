@@ -1,5 +1,5 @@
 # Table of Contents
-* [Welcome!](https://github.com/Ijwu/PhoenixPointModLoader/wiki/Introduction)
-* [In-Game Console](https://github.com/Ijwu/PhoenixPointModLoader/wiki/In-Game-Console)
-  * [For Developers](https://github.com/Ijwu/PhoenixPointModLoader/wiki/In-Game-Console-for-Developers)
-  * [Command List](https://github.com/Ijwu/PhoenixPointModLoader/wiki/Console-Command-List)
+* [Welcome!](./Home.md)
+* [In-Game Console](./In-Game-Console.md)
+  * [For Developers](./In-Game-Console-for-Developers.md)
+  * [Command List](./Console-Command-List.md)
