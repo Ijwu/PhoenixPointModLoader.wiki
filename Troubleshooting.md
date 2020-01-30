@@ -20,3 +20,12 @@ If you are having trouble loading mods, please check these things:
   * `PhoenixPoint/Mods`
 * The mods you are using target the correct version of the mod loader.
   * Mods created for version `0.1` will not be compatible with versions `0.2` and above.
+
+## Nothing Worked?
+
+If none of these steps worked, please help me out by filing a bug report in the issues section. Be sure to include your PPML log file and your Phoenix Point log file. They can be found in the following locations:
+
+* PPML: `<GameInstallDirectory>/PhoenixPoint/Mods/PPModLoader.log`
+* Phoenix Point: `C:\Users\<Username>\AppData\LocalLow\Snapshot Games Inc\Phoenix Point\output_log.txt`
+
+Be patient with me as I'm working on this mod loader in my free time and alone at the moment. I may not be the swiftest at fixing problems.
