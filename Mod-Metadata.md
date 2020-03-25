@@ -33,3 +33,9 @@ Each field may be filled in any form that Newtonsoft.JSON will deserialize. For 
   ]
 }
 ```
+
+## Default Mod Metadata
+
+If the mod loader cannot find or cannot load an appropriate metadata file for a mod, then it will create a fake, default, metadata. This is done by using the mod class's fully qualified type name for the `Name` field and the version `"0.0"` for the `Version` field.
+
+No other fields are defaulted.
