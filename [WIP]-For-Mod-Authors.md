@@ -4,7 +4,7 @@ This page is intended to provide an index of other pages relevant to mod develop
 
 ## Mod Metadata
 
-Mods may ship with metadata files. These are in the form of a JSON file which is named similarly to the assembly which contains the mod class. For more information on the mod metadata format visit the Mod Metadata page.
+Mods may ship with metadata files. These are in the form of a JSON file which is named similarly to the assembly which contains the mod class. For more information on the mod metadata format visit the [Mod Metadata](./Mod-Metadata) page.
 
 ## In-Game Console
 
