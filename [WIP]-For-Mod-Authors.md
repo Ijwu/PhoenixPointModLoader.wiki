@@ -1,4 +1,4 @@
-# For Developers
+# For Mod Authors
 
 This page is intended to provide an index of other pages relevant to mod development interests. On top of that, it will attempt provide a basic overview of the features of the mod loader from the mod author perspective.
 
