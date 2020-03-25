@@ -7,3 +7,4 @@
   * [Command List](./Console-Command-List)
 * [For Mod Authors](./[WIP]-For-Mod-Authors)
   * [Mod Metadata](./Mod-Metadata)
+  * [Mod Dependencies](./Mod-Dependencies)
