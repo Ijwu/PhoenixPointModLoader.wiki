@@ -10,6 +10,8 @@ The `Dependencies` field in the mod metadata file is of type `List<ModMetadata>`
 
 Dependencies are **weakly linked** with other mods. The mod loader scans the dependencies defined in your mod metadata and compares them to all other mods waiting to be loaded. It does a simple string comparison on the provided name as well as an quality check on the provided version for your dependency. Both fields *must match exactly* to the mod metadata of the mod you are dependent on.
 
+Please note that dependencies are not guaranteed to be loaded before the given mod. The dependency resolution, in its current state, only determines dependency existance. That means that you should wait until all mods are loaded and instantiated before attempting to access other mod classes in order to prevent unintended behavior.
+
 The intent here is to provide an extremely simple, but still useful, dependency resolution mechanism.
 
 ## Example
