@@ -28,7 +28,6 @@ If my mod `DummyMod` is dependent on `RootDummyMod` then I would define my metad
     }
   ]
 }
-}
 ```
 
 **Note:** The dependency defined in this case must **exactly** match the `Name` and `Version` in the metadata file for `RootDummyMod`. If the mod does not define a metadata file then a default one is loaded (more on that in [Mod Metadata](./Mod-Metadata)).
