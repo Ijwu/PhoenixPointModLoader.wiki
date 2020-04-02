@@ -28,7 +28,7 @@ Example source for a new console command:
 ```csharp
 public class ExampleClass
 {
-  [ConsoleCommand(Name = "hello", Description = "Prints hello to the specified person.")]
+  [ConsoleCommand(Command = "hello", Description = "Prints hello to the specified person.")]
   public static void SayHello(IConsole console, string name)
   {
     console.WriteLine($"Hello, {name}!");
